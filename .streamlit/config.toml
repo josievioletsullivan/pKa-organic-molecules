@@ -1,0 +1,58 @@
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f7f7f7"
+textColor = "#000000"
+primaryColor = "#000000"
+borderColor = "#e6e6e6"
+showWidgetBorder = true
+baseRadius = "small"
+font = "Spectral, Georgia, serif"
+headingFont = "Spectral, Georgia, serif"
+headingFontWeights = [400, 400]
+baseFontSize = 16
+
+[[theme.fontFaces]]
+family = "Spectral"
+url = "app/static/fonts/spectral-latin-300-normal.woff2"
+weight = "300"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Spectral"
+url = "app/static/fonts/spectral-latin-400-normal.woff2"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Spectral"
+url = "app/static/fonts/spectral-latin-500-normal.woff2"
+weight = "500"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Spectral"
+url = "app/static/fonts/spectral-latin-600-normal.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Spectral"
+url = "app/static/fonts/spectral-latin-300-italic.woff2"
+weight = "300"
+style = "italic"
+
+[[theme.fontFaces]]
+family = "Spectral"
+url = "app/static/fonts/spectral-latin-400-italic.woff2"
+weight = "400"
+style = "italic"
