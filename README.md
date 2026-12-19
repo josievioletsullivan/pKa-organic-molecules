@@ -1,4 +1,4 @@
-# Per-hydrogen pKa predictor (CS 229 project)
+# Per-hydrogen pKa predictor 
 
 Predict the pKa of a selected H on a drawn molecule. Plan: https://claude.ai/artifact/KVHVnsvAkdUbH2Qro3dWtV
 
