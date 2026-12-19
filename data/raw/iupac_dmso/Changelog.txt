@@ -1,0 +1,72 @@
+# Log of changes for the dataset "Acid Dissociation Constants in Selected Dipolar non-Hydrogen-Bond-Donor Solvents" (https://doi.org/10.5281/zenodo.12608876).
+
+This file details the important changes between updated versions of the pKa dataset in chronological order. The changes listed here refer to the file pKa_Data_Table.xlsx if not specifically indicated otherwise. For every version of the dataset, the file pKa_Dictionary.xlsx is updated to match pKa_Data_Table.xlsx.
+
+
+####### Changes from version 1.5.0 (published 11.04.2026) to version 2.0.0 (published 29.10.2026) #######
+
+
+======= Changes in names and identifiers ======= 
+Text identifiers (SMILES variants, InChI, and InChIKey) for 380 compounds, and CAS numbers for 1990 compounds, were added.
+Name of L23_02790 corrected from "2-[(2-BromoPhenyl)methyl]-1H-benzimidazole" to "2-[(2-Bromophenyl)methyl]-1H-benzimidazole"
+
+
+======= Change in file format ======= 
+Changed README.txt to README.md
+
+
+======= Changes to structures and acid centers =======
+Structures and/or acid centers were corrected for a large number of entries:
+- Fixed incorrect structural information for L23_02793 – L23_02810 (shifted by 1 row), in some cases with corrected acid centers. Fixed F24_00117, which had the structural information for a different compound. Fixed incorrect arrangement of double bonds for L23_04583.
+- Fixed a visualization error in the Dictionary file that previously highlighted the wrong acid centers for at least 12 of the entries.
+- Updated tautomeric forms for F24_00125 and F24_00126 to match acid center. Updated structures of L23_01346, L23_01350, and L23_01352.
+- Updated acid center types + indexes for several compounds: L23_00748, L23_00759, L23_00760 (NH to OH); L23_00743, L23_00744 (flipped order of deprotonation + structure of monoanion).
+- Added acid centers for four compounds: F24_00086, F24_00100, F24_00104, L23_02891.
+- Adjusted acid centers for 30 compounds to be more consistent with their deprotonated forms found in the table.
+- L23_00851 acid center changed to "ND".
+- L23_00745 had extra "+" sign removed from acid center label.
+- Fixed incorrect locations of acid centers for 38 other compounds.
+
+
+======= Other changes =======
+Uncertainty estimates of unlabelled pKa values based on pooled standard deviations of values from different sources were added to sheet 'Measurement uncertainty', along with a short explanation.
+Some minor corrections/additions of metadata were made in the sheets 'pKa Data' and 'References'.
+New “Neutral Parent CAS Reg” values in Dictionary for 14 entries, and updated the entry for N-methylglycine.
+
+
+
+####### Changes from version 1.4.0 (published 15.08.2025) to version 1.5.0 (published 11.04.2026) #######
+
+
+======= Added data ======= 
+
+B166: Baschieri et al 2025, https://doi.org/10.1021/acs.joc.5c01140
+C50: Cheng et al 1998, https://doi.org/10.1021/jo9715985
+F25: Franceschi et al 2023, https://doi.org/10.1021/acs.joc.2c02952
+L32: Lõkov et al 2025, https://doi.org/10.1021/acsorginorgau.4c00095
+L33: New pKa(MeCN) for 946-31-6, measured by Miko Lond
+M51: Manner et al 2008, https://doi.org/10.1021/ja801672w
+M52: Moget et al 2025, https://doi.org/10.1002/chem.202502465
+
+Altogether 53 new values (49 in MeCN and 4 in DMSO), 29 new compounds, 32 new lines.
+
+
+======= Changes in names and identifiers ======= 
+
+Name of 2609717-40-8 corrected from "2,3,5,6-Tetrafluoro-4-(trifluoromethyl)phenyl trifluoromethyl sulfone" to “2,3,5,6-Tetrafluoro-4-(trifluoromethyl)phenylmethyl trifluoromethyl sulfone”
+
+
+======= Changes in reference and comment columns ======= 
+
+5386-30-1 in MeCN: "V5" -> "V4"
+98-64-6 in MeCN: "L2" -> "L1", “ND” added to comment
+64-19-7 in MeCN: "T36" -> "J2", comment changed to “Pot, ND; doubtful”, value changed from 22.3 to 22.31
+16158-75-1 in MeCN from ref S3: label „doubtful“ added
+
+
+======= Other changes =======
+
+DOI numbers added to the sheet References (most using automated procedure)
+Some minor mistakes corrected in the sheet References
+
+

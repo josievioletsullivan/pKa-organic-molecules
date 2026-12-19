@@ -1,0 +1,10 @@
+rdkit==2026.9.3
+scikit-learn==1.10.0
+lightgbm==4.7.0
+torch==2.15.0
+streamlit==1.68.0
+streamlit-ketcher==0.0.1
+joblib
+pandas
+numpy
+openpyxl
